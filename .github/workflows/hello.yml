@@ -6,12 +6,15 @@ permissions:
   contents: read
 
 jobs:
-  greeting:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Print greeting
-        run: echo "Hello Ahmad from GitHub Actions"
-        
-        
-      - name: Print completion message
-        run: echo "Second step completed"
+      - name: Simulate build
+        run: echo "Build completed"
+
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Simulate tests
+        run: echo "Tests completed"
