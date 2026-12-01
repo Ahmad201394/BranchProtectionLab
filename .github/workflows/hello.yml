@@ -11,9 +11,7 @@ jobs:
     steps:
       - name: Print greeting
         run: echo "Hello Ahmad from GitHub Actions"
-
-      - name: Simulate failure
-        run: exit 1
-
+        
+        
       - name: Print completion message
         run: echo "Second step completed"
