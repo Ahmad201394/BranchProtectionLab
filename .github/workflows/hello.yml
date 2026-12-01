@@ -1,0 +1,13 @@
+name: First training workflow
+
+on: [push]
+
+permissions:
+  contents: read
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "Hello Ahmad from GitHub Actions"
