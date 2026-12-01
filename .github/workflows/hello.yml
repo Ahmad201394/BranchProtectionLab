@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Simulate build
-        run: exit 1
+        run: echo "Build completed"
 
   test:
     needs: build
