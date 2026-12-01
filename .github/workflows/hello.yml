@@ -11,3 +11,6 @@ jobs:
     steps:
       - name: Print greeting
         run: echo "Hello Ahmad from GitHub Actions"
+
+      - name: Print completion message
+        run: echo "Second step completed"
