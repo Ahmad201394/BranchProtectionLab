@@ -1,0 +1,19 @@
+name: First training workflow
+
+on: [push]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Simulate build
+        run: echo "Build completed"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Simulate tests
+        run: echo "Tests completed"
